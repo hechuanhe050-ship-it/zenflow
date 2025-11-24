@@ -1,0 +1,8 @@
+{
+  "name": "ZenFlow - 佛教徒每日修行伴侣",
+  "description": "一款用于每日念诵、冥想打卡、AI 佛法指导和经文分析的正念应用。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

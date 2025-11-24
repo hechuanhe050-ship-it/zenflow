@@ -1,0 +1,21 @@
+{
+  "short_name": "ZenFlow",
+  "name": "ZenFlow 禅流",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2913/2913584.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2913/2913584.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#6d5449",
+  "background_color": "#efebe6",
+  "orientation": "portrait"
+}

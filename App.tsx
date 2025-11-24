@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { AppView } from './types';
-import Navigation from './components/Navigation';
-import Dashboard from './components/Dashboard';
-import ChatBot from './components/ChatBot';
-import ImageAnalyzer from './components/ImageAnalyzer';
-import Timer from './components/Timer';
+import Navigation from './components/Navigation.tsx'; // 修复：添加 .tsx 扩展名
+import Dashboard from './components/Dashboard.tsx';   // 修复：添加 .tsx 扩展名
+import ChatBot from './components/ChatBot.tsx';       // 修复：添加 .tsx 扩展名
+import ImageAnalyzer from './components/ImageAnalyzer.tsx'; // 修复：添加 .tsx 扩展名
+import Timer from './components/Timer.tsx';           // 修复：添加 .tsx 扩展名
 
 const App: React.FC = () => {
   const [currentView, setCurrentView] = useState<AppView>(AppView.DASHBOARD);
@@ -29,7 +29,7 @@ const App: React.FC = () => {
       <header className="bg-zen-800 text-zen-50 p-4 shadow-md relative z-10">
         <h1 className="text-2xl font-serif text-center tracking-wider">ZenFlow 禅流</h1>
       </header>
-      
+        
       <main className="flex-grow overflow-hidden relative">
         {renderView()}
       </main>
